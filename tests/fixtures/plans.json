@@ -1,0 +1,4 @@
+[
+  { "@type": "Plan", "planId": "plan-bronze", "name": "Bronze" },
+  { "@type": "Plan", "planId": "plan-silver", "name": "Silver" }
+]

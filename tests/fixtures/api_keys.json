@@ -1,0 +1,7 @@
+[
+  { "@type": "ApiKey", "key": "ab12x-active-key-0001", "applicationId": "app-acme", "apiId": "api-aaa", "planId": "plan-bronze", "environmentId": "env-test", "generatedBy": "alice@acme.example", "generatedAt": "2025-01-15T09:00:00Z", "enabled": true, "deleted": false },
+  { "@type": "ApiKey", "key": "ab12x-active-key-0009", "applicationId": "app-globex", "apiId": "api-bbb", "planId": "plan-silver", "environmentId": "env-prod", "generatedBy": "bob@globex.example", "generatedAt": "2025-02-20T10:30:00Z", "enabled": true, "deleted": false },
+  { "@type": "ApiKey", "key": "qw45r-active-key-0002", "applicationId": "app-globex", "apiId": "api-bbb", "planId": "plan-silver", "environmentId": "env-prod", "generatedBy": "bob@globex.example", "generatedAt": "2025-03-01T08:00:00Z", "enabled": true, "deleted": false },
+  { "@type": "ApiKey", "key": "zz99y-disabl-key-0003", "applicationId": "app-initech", "apiId": "api-ccc", "planId": "plan-bronze", "environmentId": "env-test", "generatedBy": "carol@initech.example", "generatedAt": "2024-11-09T09:47:50Z", "enabled": false, "deleted": false },
+  { "@type": "ApiKey", "key": "dd00z-delete-key-0004", "applicationId": "app-acme", "apiId": "api-aaa", "planId": "plan-bronze", "environmentId": "env-test", "generatedBy": "alice@acme.example", "generatedAt": "2024-06-01T12:00:00Z", "enabled": true, "deleted": true }
+]

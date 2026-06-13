@@ -1,0 +1,5 @@
+[
+  { "@type": "Application", "applicationId": "app-acme", "applicationName": "acme_hr_system", "companyName": "Acme Corp", "contactName": "Alice Adams", "contactEmail": "ops@acme.example", "enabled": true, "deleted": false },
+  { "@type": "Application", "applicationId": "app-globex", "applicationName": "globex_crm", "companyName": "Globex Inc", "contactName": "Bob Brown", "contactEmail": "it@globex.example", "enabled": true, "deleted": false },
+  { "@type": "Application", "applicationId": "app-initech", "applicationName": "initech_payroll", "companyName": "Initech LLC", "contactName": "Carol Clark", "contactEmail": "admin@initech.example", "enabled": false, "deleted": false }
+]

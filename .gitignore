@@ -1,0 +1,74 @@
+# Secrets and config
+.env
+.env.*
+!.env.example
+*.env
+config.json
+*secret*
+*credentials*
+*.pem
+*.key
+.netrc
+
+# Claude files (never commit — local working notes only)
+CLAUDE.md
+.claude/
+*.claude
+claude_settings.json
+
+# GitHub Copilot files (local only, not part of the open source project)
+.github/copilot-instructions.md
+*.copilot.md
+AGENTS.md
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+develop-eggs/
+.installed.cfg
+lib/
+lib64/
+.eggs/
+.pytest_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.tox/
+.nox/
+.hypothesis/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.env/
+
+# IDE and OS
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Output files
+*.csv
+*.json.bak
+output/
+reports/

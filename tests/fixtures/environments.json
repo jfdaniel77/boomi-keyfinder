@@ -1,0 +1,4 @@
+[
+  { "@type": "Environment", "id": "env-test", "name": "Test Environment", "classification": "TEST" },
+  { "@type": "Environment", "id": "env-prod", "name": "Production Environment", "classification": "PROD" }
+]

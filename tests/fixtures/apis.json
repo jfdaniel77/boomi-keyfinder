@@ -1,0 +1,5 @@
+{
+  "api-aaa": { "name": "Acme Orders API", "title": "Acme Orders Public", "basePath": "acme/orders/v1" },
+  "api-bbb": { "name": "Globex CRM API", "title": "Globex CRM Public", "basePath": "globex/crm/v2" },
+  "api-ccc": { "name": "Initech Payroll API", "title": "Initech Payroll Public", "basePath": "initech/payroll/v1" }
+}
