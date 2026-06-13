@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1
 
 # ---------- build stage: produce a wheel from the source ----------
-FROM python:3.13-slim AS build
+FROM python:3.14-slim AS build
 
 WORKDIR /src
 # Build backend only — no dev/test extras are needed to produce the wheel.
@@ -13,7 +13,7 @@ COPY boomi_keyfinder ./boomi_keyfinder
 RUN python -m build --wheel --outdir /dist
 
 # ---------- runtime stage: minimal image with the CLI installed ----------
-FROM python:3.13-slim AS runtime
+FROM python:3.14-slim AS runtime
 
 # Don't write .pyc files or buffer stdout/stderr (cleaner container logs).
 ENV PYTHONDONTWRITEBYTECODE=1 \
